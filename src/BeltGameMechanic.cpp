@@ -12,6 +12,9 @@
 
 void BeltGameMechanic::Initialize() {
 
+
+    std::cout << "Im a change" << std::endl;
+    
     SetConfigFlags(FLAG_WINDOW_RESIZABLE);
     SetConfigFlags(FLAG_WINDOW_MAXIMIZED);
 
