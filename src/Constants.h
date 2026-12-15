@@ -16,6 +16,7 @@ namespace Constants {
     inline constexpr int WORLD_SIZE { 3500 };
     inline constexpr int CELL_SIZE { 50 };
     inline constexpr int WORLD_GRID_SIZE = (WORLD_SIZE / CELL_SIZE) *  (WORLD_SIZE / CELL_SIZE);
+    inline constexpr int WORLD_CELL_WIDTH { WORLD_SIZE / CELL_SIZE };
 
     inline const std::unordered_map<KeyboardKey, Vector2> CAMERA_INPUT_DIRECTIONS
     {

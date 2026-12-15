@@ -8,15 +8,21 @@
 #include "vector"
 
 class CameraController;
-class GridSystem;
+class GridController;
+class PlaceableController;
+class InventoryController;
 class ITickable;
+
 
 class BeltGameMechanic {
 
 
     std::vector<ITickable*> game_ticks { };
-    std::unique_ptr<GridSystem> grid_system { nullptr };
+    std::unique_ptr<GridController> grid_system { nullptr };
     std::unique_ptr<CameraController> camera_controller { nullptr };
+    std::unique_ptr<PlaceableController> placeable_controller { nullptr };
+    std::unique_ptr<InventoryController> inventory_controller { nullptr };
+
 
 public:
     void Initialize();

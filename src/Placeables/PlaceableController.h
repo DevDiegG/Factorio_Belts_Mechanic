@@ -8,18 +8,25 @@
 #include "../Interfaces/ITickable.h"
 
 class InventoryController;
-class GridSystem;
+class GridController;
 
 class PlaceableController : public ITickable {
 
-    std::shared_ptr<InventoryController> inventory_controller;
-    std::shared_ptr<GridSystem> game_grid_system;
+    InventoryController* inventory_controller { nullptr };
+    GridController* grid_controller { nullptr };
 
     void PlaceObject();
-
     void RemoveObject();
-
     void Tick(float delta_time) override;
+
+public:
+
+    void Construct(InventoryController* inventory_controller, GridController* game_grid_system) {
+
+        this->inventory_controller = inventory_controller;
+        this->grid_controller = game_grid_system;
+    }
+
 };
 
 

@@ -27,8 +27,8 @@ add_executable(Factorio_Belts_Mechanic main.cpp
         Camera/CameraController.cpp
         Camera/CameraController.h
         Utils.h
-        GridClasses/GridSystem.cpp
-        GridClasses/GridSystem.h
+        GridClasses/GridController.cpp
+        GridClasses/GridController.h
         GridClasses/GridCell.cpp
         GridClasses/GridCell.h
         Interfaces/IPlaceable.cpp

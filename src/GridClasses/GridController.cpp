@@ -2,14 +2,14 @@
 // Created by diego on 14/12/2026.
 //
 
-#include "GridSystem.h"
+#include "GridController.h"
 
-GridSystem::GridSystem(std::size_t grid_width, std::size_t grid_height) : grid_width(grid_width), grid_height(grid_height) {
+GridController::GridController(std::size_t grid_width, std::size_t grid_height) : grid_width(grid_width), grid_height(grid_height) {
 
     grid = std::make_unique<GridArray>();
 }
 
-void GridSystem::Draw() {
+void GridController::Draw() {
 
     constexpr int cell_size =  Constants::CELL_SIZE;
 
@@ -24,7 +24,7 @@ void GridSystem::Draw() {
     }
 }
 
-void GridSystem::Tick(float delta_time) {
+void GridController::Tick(float delta_time) {
 
     Draw();
 }

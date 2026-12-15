@@ -14,17 +14,22 @@
 
 typedef std::array<GridCell, Constants::WORLD_GRID_SIZE> GridArray;
 
-class GridSystem : public ITickable {
+class GridController : public ITickable {
 
     const std::size_t grid_width;
     const std::size_t grid_height;
     std::unique_ptr<GridArray> grid { nullptr };
-
 public:
 
-    GridSystem(std::size_t grid_width, std::size_t grid_height);
+    GridController(std::size_t grid_width, std::size_t grid_height);
     void Draw();
     void Tick(float delta_time) override;
+
+
+    GridCell& operator[](std::size_t index) {
+        return grid->at(index);
+    }
+
 };
 
 

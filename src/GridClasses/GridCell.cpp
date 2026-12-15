@@ -7,3 +7,8 @@
 GridCell::~GridCell() = default;
 
 GridCell::GridCell() = default;
+
+void GridCell::Draw() {
+
+    
+}

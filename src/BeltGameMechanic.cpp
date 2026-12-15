@@ -2,19 +2,20 @@
 // Created by diego on 14/12/2026.
 //
 
-#include "GridClasses/GridSystem.h"
+#include "GridClasses/GridController.h"
 #include "Camera/CameraController.h"
+#include "Placeables/PlaceableController.h"
+#include "Inventory/InventoryController.h"
 #include "BeltGameMechanic.h"
 #include <iostream>
 #include <ostream>
 #include "raylib.h"
 #include "Utils.h"
 
+
 void BeltGameMechanic::Initialize() {
 
 
-    std::cout << "Im a change" << std::endl;
-    
     SetConfigFlags(FLAG_WINDOW_RESIZABLE);
     SetConfigFlags(FLAG_WINDOW_MAXIMIZED);
 
@@ -24,8 +25,14 @@ void BeltGameMechanic::Initialize() {
     SetTargetFPS(60);
 
     camera_controller = std::make_unique<CameraController>();
-    grid_system = std::make_unique<GridSystem>(Constants::WORLD_SIZE, Constants::WORLD_SIZE);
+    placeable_controller = std::make_unique<PlaceableController>();
+    grid_system = std::make_unique<GridController>(Constants::WORLD_SIZE, Constants::WORLD_SIZE);
+    inventory_controller = std::make_unique<InventoryController>();
 
+    placeable_controller->Construct(inventory_controller.get() , grid_system.get());
+
+    game_ticks.push_back(inventory_controller.get());
+    game_ticks.push_back(placeable_controller.get());
     game_ticks.push_back(grid_system.get());
     game_ticks.push_back(camera_controller.get());
 
@@ -49,8 +56,6 @@ void BeltGameMechanic::Tick() {
     }
 
     Vector2 pos = Utils::GetGridWorldPoint(GetScreenToWorld2D(GetMousePosition(), Constants::GAME_CAMERA), Constants::CELL_SIZE);
-
-    std::cout << pos.x << ' ' << pos.y << std::endl;
 
     DrawRectangle(pos.x, pos.y, Constants::CELL_SIZE, Constants::CELL_SIZE, RED);
 
