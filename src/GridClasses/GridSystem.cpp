@@ -1,0 +1,30 @@
+﻿//
+// Created by diego on 14/12/2026.
+//
+
+#include "GridSystem.h"
+
+GridSystem::GridSystem(std::size_t grid_width, std::size_t grid_height) : grid_width(grid_width), grid_height(grid_height) {
+
+    grid = std::make_unique<GridArray>();
+}
+
+void GridSystem::Draw() {
+
+    constexpr int cell_size =  Constants::CELL_SIZE;
+
+    for (int i = 0; i < grid_width; i++) {
+
+        DrawLine(i * cell_size, 0 , i * Constants::CELL_SIZE, Constants::WORLD_SIZE, BLACK);
+    }
+
+    for (int i = 0; i <  grid_height; i++) {
+
+        DrawLine(0 , i * cell_size, Constants::WORLD_SIZE, i * cell_size, BLACK);
+    }
+}
+
+void GridSystem::Tick(float delta_time) {
+
+    Draw();
+}

@@ -1,0 +1,2024 @@
+{
+ "tile_size": 16,
+ "frames": 4,
+ "px_per_frame": 1,
+ "tiers": {
+  "steel": {
+   "fps": 12.5,
+   "item_speed_px_per_s": 12.5,
+   "rows": 44
+  },
+  "copper": {
+   "fps": 25.0,
+   "item_speed_px_per_s": 25.0,
+   "rows": 44
+  },
+  "violet": {
+   "fps": 37.5,
+   "item_speed_px_per_s": 37.5,
+   "rows": 44
+  }
+ },
+ "pieces": [
+  {
+   "name": "steel_straight_n",
+   "tier": "steel",
+   "base": "straight_n",
+   "kind": "straight",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 0
+  },
+  {
+   "name": "steel_straight_e",
+   "tier": "steel",
+   "base": "straight_e",
+   "kind": "straight",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 1,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_straight_s",
+   "tier": "steel",
+   "base": "straight_s",
+   "kind": "straight",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 2,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_straight_w",
+   "tier": "steel",
+   "base": "straight_w",
+   "kind": "straight",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 3
+  },
+  {
+   "name": "steel_corner_n_to_e",
+   "tier": "steel",
+   "base": "corner_n_to_e",
+   "kind": "corner",
+   "flow": "e",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 4,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_corner_n_to_w",
+   "tier": "steel",
+   "base": "corner_n_to_w",
+   "kind": "corner",
+   "flow": "w",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 5
+  },
+  {
+   "name": "steel_corner_e_to_s",
+   "tier": "steel",
+   "base": "corner_e_to_s",
+   "kind": "corner",
+   "flow": "s",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 6,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_corner_e_to_n",
+   "tier": "steel",
+   "base": "corner_e_to_n",
+   "kind": "corner",
+   "flow": "n",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 7,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_corner_s_to_w",
+   "tier": "steel",
+   "base": "corner_s_to_w",
+   "kind": "corner",
+   "flow": "w",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 8
+  },
+  {
+   "name": "steel_corner_s_to_e",
+   "tier": "steel",
+   "base": "corner_s_to_e",
+   "kind": "corner",
+   "flow": "e",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 9,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_corner_w_to_n",
+   "tier": "steel",
+   "base": "corner_w_to_n",
+   "kind": "corner",
+   "flow": "n",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 10
+  },
+  {
+   "name": "steel_corner_w_to_s",
+   "tier": "steel",
+   "base": "corner_w_to_s",
+   "kind": "corner",
+   "flow": "s",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 11
+  },
+  {
+   "name": "steel_merge_n_from_w",
+   "tier": "steel",
+   "base": "merge_n_from_w",
+   "kind": "merge",
+   "flow": "n",
+   "in_edges": [
+    "s",
+    "w"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 12
+  },
+  {
+   "name": "steel_merge_n_from_e",
+   "tier": "steel",
+   "base": "merge_n_from_e",
+   "kind": "merge",
+   "flow": "n",
+   "in_edges": [
+    "s",
+    "e"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 13
+  },
+  {
+   "name": "steel_merge_e_from_n",
+   "tier": "steel",
+   "base": "merge_e_from_n",
+   "kind": "merge",
+   "flow": "e",
+   "in_edges": [
+    "w",
+    "n"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 14,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_merge_e_from_s",
+   "tier": "steel",
+   "base": "merge_e_from_s",
+   "kind": "merge",
+   "flow": "e",
+   "in_edges": [
+    "w",
+    "s"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 15,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_merge_s_from_e",
+   "tier": "steel",
+   "base": "merge_s_from_e",
+   "kind": "merge",
+   "flow": "s",
+   "in_edges": [
+    "n",
+    "e"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 16,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_merge_s_from_w",
+   "tier": "steel",
+   "base": "merge_s_from_w",
+   "kind": "merge",
+   "flow": "s",
+   "in_edges": [
+    "n",
+    "w"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 17,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_merge_w_from_s",
+   "tier": "steel",
+   "base": "merge_w_from_s",
+   "kind": "merge",
+   "flow": "w",
+   "in_edges": [
+    "e",
+    "s"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 18
+  },
+  {
+   "name": "steel_merge_w_from_n",
+   "tier": "steel",
+   "base": "merge_w_from_n",
+   "kind": "merge",
+   "flow": "w",
+   "in_edges": [
+    "e",
+    "n"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 19
+  },
+  {
+   "name": "steel_splitter_n_to_w",
+   "tier": "steel",
+   "base": "splitter_n_to_w",
+   "kind": "splitter",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n",
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 20
+  },
+  {
+   "name": "steel_splitter_n_to_e",
+   "tier": "steel",
+   "base": "splitter_n_to_e",
+   "kind": "splitter",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n",
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 21
+  },
+  {
+   "name": "steel_splitter_e_to_n",
+   "tier": "steel",
+   "base": "splitter_e_to_n",
+   "kind": "splitter",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e",
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 22
+  },
+  {
+   "name": "steel_splitter_e_to_s",
+   "tier": "steel",
+   "base": "splitter_e_to_s",
+   "kind": "splitter",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e",
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 23
+  },
+  {
+   "name": "steel_splitter_s_to_e",
+   "tier": "steel",
+   "base": "splitter_s_to_e",
+   "kind": "splitter",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s",
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 24
+  },
+  {
+   "name": "steel_splitter_s_to_w",
+   "tier": "steel",
+   "base": "splitter_s_to_w",
+   "kind": "splitter",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s",
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 25
+  },
+  {
+   "name": "steel_splitter_w_to_s",
+   "tier": "steel",
+   "base": "splitter_w_to_s",
+   "kind": "splitter",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w",
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 26
+  },
+  {
+   "name": "steel_splitter_w_to_n",
+   "tier": "steel",
+   "base": "splitter_w_to_n",
+   "kind": "splitter",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w",
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 27
+  },
+  {
+   "name": "steel_start_n",
+   "tier": "steel",
+   "base": "start_n",
+   "kind": "start",
+   "flow": "n",
+   "in_edges": [],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 28
+  },
+  {
+   "name": "steel_end_n",
+   "tier": "steel",
+   "base": "end_n",
+   "kind": "end",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 29
+  },
+  {
+   "name": "steel_start_e",
+   "tier": "steel",
+   "base": "start_e",
+   "kind": "start",
+   "flow": "e",
+   "in_edges": [],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 30,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_end_e",
+   "tier": "steel",
+   "base": "end_e",
+   "kind": "end",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 31,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_start_s",
+   "tier": "steel",
+   "base": "start_s",
+   "kind": "start",
+   "flow": "s",
+   "in_edges": [],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 32,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_end_s",
+   "tier": "steel",
+   "base": "end_s",
+   "kind": "end",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 33,
+   "terrain_canonical": true
+  },
+  {
+   "name": "steel_start_w",
+   "tier": "steel",
+   "base": "start_w",
+   "kind": "start",
+   "flow": "w",
+   "in_edges": [],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 34
+  },
+  {
+   "name": "steel_end_w",
+   "tier": "steel",
+   "base": "end_w",
+   "kind": "end",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 35
+  },
+  {
+   "name": "steel_underground_in_n",
+   "tier": "steel",
+   "base": "underground_in_n",
+   "kind": "underground_in",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 36,
+   "hood_side": "n"
+  },
+  {
+   "name": "steel_underground_out_n",
+   "tier": "steel",
+   "base": "underground_out_n",
+   "kind": "underground_out",
+   "flow": "n",
+   "in_edges": [],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 37,
+   "hood_side": "s"
+  },
+  {
+   "name": "steel_underground_in_e",
+   "tier": "steel",
+   "base": "underground_in_e",
+   "kind": "underground_in",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 38,
+   "hood_side": "e"
+  },
+  {
+   "name": "steel_underground_out_e",
+   "tier": "steel",
+   "base": "underground_out_e",
+   "kind": "underground_out",
+   "flow": "e",
+   "in_edges": [],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 39,
+   "hood_side": "w"
+  },
+  {
+   "name": "steel_underground_in_s",
+   "tier": "steel",
+   "base": "underground_in_s",
+   "kind": "underground_in",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 40,
+   "hood_side": "s"
+  },
+  {
+   "name": "steel_underground_out_s",
+   "tier": "steel",
+   "base": "underground_out_s",
+   "kind": "underground_out",
+   "flow": "s",
+   "in_edges": [],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 41,
+   "hood_side": "n"
+  },
+  {
+   "name": "steel_underground_in_w",
+   "tier": "steel",
+   "base": "underground_in_w",
+   "kind": "underground_in",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 42,
+   "hood_side": "w"
+  },
+  {
+   "name": "steel_underground_out_w",
+   "tier": "steel",
+   "base": "underground_out_w",
+   "kind": "underground_out",
+   "flow": "w",
+   "in_edges": [],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_steel_atlas_16.png",
+   "atlas_row": 43,
+   "hood_side": "e"
+  },
+  {
+   "name": "copper_straight_n",
+   "tier": "copper",
+   "base": "straight_n",
+   "kind": "straight",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 0
+  },
+  {
+   "name": "copper_straight_e",
+   "tier": "copper",
+   "base": "straight_e",
+   "kind": "straight",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 1,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_straight_s",
+   "tier": "copper",
+   "base": "straight_s",
+   "kind": "straight",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 2,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_straight_w",
+   "tier": "copper",
+   "base": "straight_w",
+   "kind": "straight",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 3
+  },
+  {
+   "name": "copper_corner_n_to_e",
+   "tier": "copper",
+   "base": "corner_n_to_e",
+   "kind": "corner",
+   "flow": "e",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 4,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_corner_n_to_w",
+   "tier": "copper",
+   "base": "corner_n_to_w",
+   "kind": "corner",
+   "flow": "w",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 5
+  },
+  {
+   "name": "copper_corner_e_to_s",
+   "tier": "copper",
+   "base": "corner_e_to_s",
+   "kind": "corner",
+   "flow": "s",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 6,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_corner_e_to_n",
+   "tier": "copper",
+   "base": "corner_e_to_n",
+   "kind": "corner",
+   "flow": "n",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 7,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_corner_s_to_w",
+   "tier": "copper",
+   "base": "corner_s_to_w",
+   "kind": "corner",
+   "flow": "w",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 8
+  },
+  {
+   "name": "copper_corner_s_to_e",
+   "tier": "copper",
+   "base": "corner_s_to_e",
+   "kind": "corner",
+   "flow": "e",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 9,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_corner_w_to_n",
+   "tier": "copper",
+   "base": "corner_w_to_n",
+   "kind": "corner",
+   "flow": "n",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 10
+  },
+  {
+   "name": "copper_corner_w_to_s",
+   "tier": "copper",
+   "base": "corner_w_to_s",
+   "kind": "corner",
+   "flow": "s",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 11
+  },
+  {
+   "name": "copper_merge_n_from_w",
+   "tier": "copper",
+   "base": "merge_n_from_w",
+   "kind": "merge",
+   "flow": "n",
+   "in_edges": [
+    "s",
+    "w"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 12
+  },
+  {
+   "name": "copper_merge_n_from_e",
+   "tier": "copper",
+   "base": "merge_n_from_e",
+   "kind": "merge",
+   "flow": "n",
+   "in_edges": [
+    "s",
+    "e"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 13
+  },
+  {
+   "name": "copper_merge_e_from_n",
+   "tier": "copper",
+   "base": "merge_e_from_n",
+   "kind": "merge",
+   "flow": "e",
+   "in_edges": [
+    "w",
+    "n"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 14,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_merge_e_from_s",
+   "tier": "copper",
+   "base": "merge_e_from_s",
+   "kind": "merge",
+   "flow": "e",
+   "in_edges": [
+    "w",
+    "s"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 15,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_merge_s_from_e",
+   "tier": "copper",
+   "base": "merge_s_from_e",
+   "kind": "merge",
+   "flow": "s",
+   "in_edges": [
+    "n",
+    "e"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 16,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_merge_s_from_w",
+   "tier": "copper",
+   "base": "merge_s_from_w",
+   "kind": "merge",
+   "flow": "s",
+   "in_edges": [
+    "n",
+    "w"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 17,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_merge_w_from_s",
+   "tier": "copper",
+   "base": "merge_w_from_s",
+   "kind": "merge",
+   "flow": "w",
+   "in_edges": [
+    "e",
+    "s"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 18
+  },
+  {
+   "name": "copper_merge_w_from_n",
+   "tier": "copper",
+   "base": "merge_w_from_n",
+   "kind": "merge",
+   "flow": "w",
+   "in_edges": [
+    "e",
+    "n"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 19
+  },
+  {
+   "name": "copper_splitter_n_to_w",
+   "tier": "copper",
+   "base": "splitter_n_to_w",
+   "kind": "splitter",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n",
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 20
+  },
+  {
+   "name": "copper_splitter_n_to_e",
+   "tier": "copper",
+   "base": "splitter_n_to_e",
+   "kind": "splitter",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n",
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 21
+  },
+  {
+   "name": "copper_splitter_e_to_n",
+   "tier": "copper",
+   "base": "splitter_e_to_n",
+   "kind": "splitter",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e",
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 22
+  },
+  {
+   "name": "copper_splitter_e_to_s",
+   "tier": "copper",
+   "base": "splitter_e_to_s",
+   "kind": "splitter",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e",
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 23
+  },
+  {
+   "name": "copper_splitter_s_to_e",
+   "tier": "copper",
+   "base": "splitter_s_to_e",
+   "kind": "splitter",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s",
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 24
+  },
+  {
+   "name": "copper_splitter_s_to_w",
+   "tier": "copper",
+   "base": "splitter_s_to_w",
+   "kind": "splitter",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s",
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 25
+  },
+  {
+   "name": "copper_splitter_w_to_s",
+   "tier": "copper",
+   "base": "splitter_w_to_s",
+   "kind": "splitter",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w",
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 26
+  },
+  {
+   "name": "copper_splitter_w_to_n",
+   "tier": "copper",
+   "base": "splitter_w_to_n",
+   "kind": "splitter",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w",
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 27
+  },
+  {
+   "name": "copper_start_n",
+   "tier": "copper",
+   "base": "start_n",
+   "kind": "start",
+   "flow": "n",
+   "in_edges": [],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 28
+  },
+  {
+   "name": "copper_end_n",
+   "tier": "copper",
+   "base": "end_n",
+   "kind": "end",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 29
+  },
+  {
+   "name": "copper_start_e",
+   "tier": "copper",
+   "base": "start_e",
+   "kind": "start",
+   "flow": "e",
+   "in_edges": [],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 30,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_end_e",
+   "tier": "copper",
+   "base": "end_e",
+   "kind": "end",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 31,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_start_s",
+   "tier": "copper",
+   "base": "start_s",
+   "kind": "start",
+   "flow": "s",
+   "in_edges": [],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 32,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_end_s",
+   "tier": "copper",
+   "base": "end_s",
+   "kind": "end",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 33,
+   "terrain_canonical": true
+  },
+  {
+   "name": "copper_start_w",
+   "tier": "copper",
+   "base": "start_w",
+   "kind": "start",
+   "flow": "w",
+   "in_edges": [],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 34
+  },
+  {
+   "name": "copper_end_w",
+   "tier": "copper",
+   "base": "end_w",
+   "kind": "end",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 35
+  },
+  {
+   "name": "copper_underground_in_n",
+   "tier": "copper",
+   "base": "underground_in_n",
+   "kind": "underground_in",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 36,
+   "hood_side": "n"
+  },
+  {
+   "name": "copper_underground_out_n",
+   "tier": "copper",
+   "base": "underground_out_n",
+   "kind": "underground_out",
+   "flow": "n",
+   "in_edges": [],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 37,
+   "hood_side": "s"
+  },
+  {
+   "name": "copper_underground_in_e",
+   "tier": "copper",
+   "base": "underground_in_e",
+   "kind": "underground_in",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 38,
+   "hood_side": "e"
+  },
+  {
+   "name": "copper_underground_out_e",
+   "tier": "copper",
+   "base": "underground_out_e",
+   "kind": "underground_out",
+   "flow": "e",
+   "in_edges": [],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 39,
+   "hood_side": "w"
+  },
+  {
+   "name": "copper_underground_in_s",
+   "tier": "copper",
+   "base": "underground_in_s",
+   "kind": "underground_in",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 40,
+   "hood_side": "s"
+  },
+  {
+   "name": "copper_underground_out_s",
+   "tier": "copper",
+   "base": "underground_out_s",
+   "kind": "underground_out",
+   "flow": "s",
+   "in_edges": [],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 41,
+   "hood_side": "n"
+  },
+  {
+   "name": "copper_underground_in_w",
+   "tier": "copper",
+   "base": "underground_in_w",
+   "kind": "underground_in",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 42,
+   "hood_side": "w"
+  },
+  {
+   "name": "copper_underground_out_w",
+   "tier": "copper",
+   "base": "underground_out_w",
+   "kind": "underground_out",
+   "flow": "w",
+   "in_edges": [],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_copper_atlas_16.png",
+   "atlas_row": 43,
+   "hood_side": "e"
+  },
+  {
+   "name": "violet_straight_n",
+   "tier": "violet",
+   "base": "straight_n",
+   "kind": "straight",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 0
+  },
+  {
+   "name": "violet_straight_e",
+   "tier": "violet",
+   "base": "straight_e",
+   "kind": "straight",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 1,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_straight_s",
+   "tier": "violet",
+   "base": "straight_s",
+   "kind": "straight",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 2,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_straight_w",
+   "tier": "violet",
+   "base": "straight_w",
+   "kind": "straight",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 3
+  },
+  {
+   "name": "violet_corner_n_to_e",
+   "tier": "violet",
+   "base": "corner_n_to_e",
+   "kind": "corner",
+   "flow": "e",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 4,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_corner_n_to_w",
+   "tier": "violet",
+   "base": "corner_n_to_w",
+   "kind": "corner",
+   "flow": "w",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 5
+  },
+  {
+   "name": "violet_corner_e_to_s",
+   "tier": "violet",
+   "base": "corner_e_to_s",
+   "kind": "corner",
+   "flow": "s",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 6,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_corner_e_to_n",
+   "tier": "violet",
+   "base": "corner_e_to_n",
+   "kind": "corner",
+   "flow": "n",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 7,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_corner_s_to_w",
+   "tier": "violet",
+   "base": "corner_s_to_w",
+   "kind": "corner",
+   "flow": "w",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 8
+  },
+  {
+   "name": "violet_corner_s_to_e",
+   "tier": "violet",
+   "base": "corner_s_to_e",
+   "kind": "corner",
+   "flow": "e",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 9,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_corner_w_to_n",
+   "tier": "violet",
+   "base": "corner_w_to_n",
+   "kind": "corner",
+   "flow": "n",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 10
+  },
+  {
+   "name": "violet_corner_w_to_s",
+   "tier": "violet",
+   "base": "corner_w_to_s",
+   "kind": "corner",
+   "flow": "s",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 11
+  },
+  {
+   "name": "violet_merge_n_from_w",
+   "tier": "violet",
+   "base": "merge_n_from_w",
+   "kind": "merge",
+   "flow": "n",
+   "in_edges": [
+    "s",
+    "w"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 12
+  },
+  {
+   "name": "violet_merge_n_from_e",
+   "tier": "violet",
+   "base": "merge_n_from_e",
+   "kind": "merge",
+   "flow": "n",
+   "in_edges": [
+    "s",
+    "e"
+   ],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 13
+  },
+  {
+   "name": "violet_merge_e_from_n",
+   "tier": "violet",
+   "base": "merge_e_from_n",
+   "kind": "merge",
+   "flow": "e",
+   "in_edges": [
+    "w",
+    "n"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 14,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_merge_e_from_s",
+   "tier": "violet",
+   "base": "merge_e_from_s",
+   "kind": "merge",
+   "flow": "e",
+   "in_edges": [
+    "w",
+    "s"
+   ],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 15,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_merge_s_from_e",
+   "tier": "violet",
+   "base": "merge_s_from_e",
+   "kind": "merge",
+   "flow": "s",
+   "in_edges": [
+    "n",
+    "e"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 16,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_merge_s_from_w",
+   "tier": "violet",
+   "base": "merge_s_from_w",
+   "kind": "merge",
+   "flow": "s",
+   "in_edges": [
+    "n",
+    "w"
+   ],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 17,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_merge_w_from_s",
+   "tier": "violet",
+   "base": "merge_w_from_s",
+   "kind": "merge",
+   "flow": "w",
+   "in_edges": [
+    "e",
+    "s"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 18
+  },
+  {
+   "name": "violet_merge_w_from_n",
+   "tier": "violet",
+   "base": "merge_w_from_n",
+   "kind": "merge",
+   "flow": "w",
+   "in_edges": [
+    "e",
+    "n"
+   ],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 19
+  },
+  {
+   "name": "violet_splitter_n_to_w",
+   "tier": "violet",
+   "base": "splitter_n_to_w",
+   "kind": "splitter",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n",
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 20
+  },
+  {
+   "name": "violet_splitter_n_to_e",
+   "tier": "violet",
+   "base": "splitter_n_to_e",
+   "kind": "splitter",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [
+    "n",
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 21
+  },
+  {
+   "name": "violet_splitter_e_to_n",
+   "tier": "violet",
+   "base": "splitter_e_to_n",
+   "kind": "splitter",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e",
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 22
+  },
+  {
+   "name": "violet_splitter_e_to_s",
+   "tier": "violet",
+   "base": "splitter_e_to_s",
+   "kind": "splitter",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [
+    "e",
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 23
+  },
+  {
+   "name": "violet_splitter_s_to_e",
+   "tier": "violet",
+   "base": "splitter_s_to_e",
+   "kind": "splitter",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s",
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 24
+  },
+  {
+   "name": "violet_splitter_s_to_w",
+   "tier": "violet",
+   "base": "splitter_s_to_w",
+   "kind": "splitter",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [
+    "s",
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 25
+  },
+  {
+   "name": "violet_splitter_w_to_s",
+   "tier": "violet",
+   "base": "splitter_w_to_s",
+   "kind": "splitter",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w",
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 26
+  },
+  {
+   "name": "violet_splitter_w_to_n",
+   "tier": "violet",
+   "base": "splitter_w_to_n",
+   "kind": "splitter",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [
+    "w",
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 27
+  },
+  {
+   "name": "violet_start_n",
+   "tier": "violet",
+   "base": "start_n",
+   "kind": "start",
+   "flow": "n",
+   "in_edges": [],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 28
+  },
+  {
+   "name": "violet_end_n",
+   "tier": "violet",
+   "base": "end_n",
+   "kind": "end",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 29
+  },
+  {
+   "name": "violet_start_e",
+   "tier": "violet",
+   "base": "start_e",
+   "kind": "start",
+   "flow": "e",
+   "in_edges": [],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 30,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_end_e",
+   "tier": "violet",
+   "base": "end_e",
+   "kind": "end",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 31,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_start_s",
+   "tier": "violet",
+   "base": "start_s",
+   "kind": "start",
+   "flow": "s",
+   "in_edges": [],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 32,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_end_s",
+   "tier": "violet",
+   "base": "end_s",
+   "kind": "end",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 33,
+   "terrain_canonical": true
+  },
+  {
+   "name": "violet_start_w",
+   "tier": "violet",
+   "base": "start_w",
+   "kind": "start",
+   "flow": "w",
+   "in_edges": [],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 34
+  },
+  {
+   "name": "violet_end_w",
+   "tier": "violet",
+   "base": "end_w",
+   "kind": "end",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 35
+  },
+  {
+   "name": "violet_underground_in_n",
+   "tier": "violet",
+   "base": "underground_in_n",
+   "kind": "underground_in",
+   "flow": "n",
+   "in_edges": [
+    "s"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 36,
+   "hood_side": "n"
+  },
+  {
+   "name": "violet_underground_out_n",
+   "tier": "violet",
+   "base": "underground_out_n",
+   "kind": "underground_out",
+   "flow": "n",
+   "in_edges": [],
+   "out_edges": [
+    "n"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 37,
+   "hood_side": "s"
+  },
+  {
+   "name": "violet_underground_in_e",
+   "tier": "violet",
+   "base": "underground_in_e",
+   "kind": "underground_in",
+   "flow": "e",
+   "in_edges": [
+    "w"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 38,
+   "hood_side": "e"
+  },
+  {
+   "name": "violet_underground_out_e",
+   "tier": "violet",
+   "base": "underground_out_e",
+   "kind": "underground_out",
+   "flow": "e",
+   "in_edges": [],
+   "out_edges": [
+    "e"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 39,
+   "hood_side": "w"
+  },
+  {
+   "name": "violet_underground_in_s",
+   "tier": "violet",
+   "base": "underground_in_s",
+   "kind": "underground_in",
+   "flow": "s",
+   "in_edges": [
+    "n"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 40,
+   "hood_side": "s"
+  },
+  {
+   "name": "violet_underground_out_s",
+   "tier": "violet",
+   "base": "underground_out_s",
+   "kind": "underground_out",
+   "flow": "s",
+   "in_edges": [],
+   "out_edges": [
+    "s"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 41,
+   "hood_side": "n"
+  },
+  {
+   "name": "violet_underground_in_w",
+   "tier": "violet",
+   "base": "underground_in_w",
+   "kind": "underground_in",
+   "flow": "w",
+   "in_edges": [
+    "e"
+   ],
+   "out_edges": [],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 42,
+   "hood_side": "w"
+  },
+  {
+   "name": "violet_underground_out_w",
+   "tier": "violet",
+   "base": "underground_out_w",
+   "kind": "underground_out",
+   "flow": "w",
+   "in_edges": [],
+   "out_edges": [
+    "w"
+   ],
+   "atlas": "sprites/atlas/bw_belts_violet_atlas_16.png",
+   "atlas_row": 43,
+   "hood_side": "e"
+  }
+ ],
+ "underground_note": "underground_in_<d> swallows items flowing <d>; pair it with underground_out_<d> up to N tiles further along <d> (game rule, suggested max gap 4/6/8 tiles for steel/copper/violet). Items are hidden between the pair.",
+ "terrain_note": "pieces with terrain_canonical=true are the ones placed by Godot terrain / Tiled Wang painting (one per connection shape and tier: 4 caps, 2 straights, 4 corners, 4 T-merges). Painting gives the shape; flow defaults to east/south. Use belt_autotile.gd paint_path() for a specific direction."
+}

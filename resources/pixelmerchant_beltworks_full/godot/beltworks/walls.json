@@ -1,0 +1,218 @@
+{
+ "tile_size": 16,
+ "autotile": "4-bit: n=1 e=2 s=4 w=8 (bit set = wall neighbour on that side)",
+ "atlas": "sprites/atlas/bw_walls_atlas_16.png",
+ "atlas_layout": "4x4 grid, cell (mask%4, mask//4)",
+ "godot": "TileSet terrain mode \"Match Sides\": set the peering bit on each side whose mask bit is set",
+ "tiled": "Wang set type \"edge\": edge colour 1 on each side whose mask bit is set",
+ "front_face_rows": 5,
+ "tiles": [
+  {
+   "name": "wall_o",
+   "mask": 0,
+   "connects": [],
+   "file": "sprites/walls/bw_wall_o_16.png",
+   "atlas_cell": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wall_n",
+   "mask": 1,
+   "connects": [
+    "n"
+   ],
+   "file": "sprites/walls/bw_wall_n_16.png",
+   "atlas_cell": [
+    1,
+    0
+   ]
+  },
+  {
+   "name": "wall_e",
+   "mask": 2,
+   "connects": [
+    "e"
+   ],
+   "file": "sprites/walls/bw_wall_e_16.png",
+   "atlas_cell": [
+    2,
+    0
+   ]
+  },
+  {
+   "name": "wall_ne",
+   "mask": 3,
+   "connects": [
+    "n",
+    "e"
+   ],
+   "file": "sprites/walls/bw_wall_ne_16.png",
+   "atlas_cell": [
+    3,
+    0
+   ]
+  },
+  {
+   "name": "wall_s",
+   "mask": 4,
+   "connects": [
+    "s"
+   ],
+   "file": "sprites/walls/bw_wall_s_16.png",
+   "atlas_cell": [
+    0,
+    1
+   ]
+  },
+  {
+   "name": "wall_ns",
+   "mask": 5,
+   "connects": [
+    "n",
+    "s"
+   ],
+   "file": "sprites/walls/bw_wall_ns_16.png",
+   "atlas_cell": [
+    1,
+    1
+   ]
+  },
+  {
+   "name": "wall_es",
+   "mask": 6,
+   "connects": [
+    "e",
+    "s"
+   ],
+   "file": "sprites/walls/bw_wall_es_16.png",
+   "atlas_cell": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "wall_nes",
+   "mask": 7,
+   "connects": [
+    "n",
+    "e",
+    "s"
+   ],
+   "file": "sprites/walls/bw_wall_nes_16.png",
+   "atlas_cell": [
+    3,
+    1
+   ]
+  },
+  {
+   "name": "wall_w",
+   "mask": 8,
+   "connects": [
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_w_16.png",
+   "atlas_cell": [
+    0,
+    2
+   ]
+  },
+  {
+   "name": "wall_nw",
+   "mask": 9,
+   "connects": [
+    "n",
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_nw_16.png",
+   "atlas_cell": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "wall_ew",
+   "mask": 10,
+   "connects": [
+    "e",
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_ew_16.png",
+   "atlas_cell": [
+    2,
+    2
+   ]
+  },
+  {
+   "name": "wall_new",
+   "mask": 11,
+   "connects": [
+    "n",
+    "e",
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_new_16.png",
+   "atlas_cell": [
+    3,
+    2
+   ]
+  },
+  {
+   "name": "wall_sw",
+   "mask": 12,
+   "connects": [
+    "s",
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_sw_16.png",
+   "atlas_cell": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "wall_nsw",
+   "mask": 13,
+   "connects": [
+    "n",
+    "s",
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_nsw_16.png",
+   "atlas_cell": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "wall_esw",
+   "mask": 14,
+   "connects": [
+    "e",
+    "s",
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_esw_16.png",
+   "atlas_cell": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "wall_nesw",
+   "mask": 15,
+   "connects": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "file": "sprites/walls/bw_wall_nesw_16.png",
+   "atlas_cell": [
+    3,
+    3
+   ]
+  }
+ ]
+}

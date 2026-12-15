@@ -1,0 +1,290 @@
+{
+ "note": "Example recipe chain for prototyping; balance it for your own game. atlas_cell = [col,row] in bw_items_icons_16.png / bw_items_belt_8.png.",
+ "items": [
+  {
+   "id": "iron_ore",
+   "tier": "raw",
+   "icon16": "items/bw_item_iron_ore_16.png",
+   "belt8": "items/bw_item_iron_ore_8.png",
+   "atlas_cell": [
+    0,
+    0
+   ],
+   "recipe": null,
+   "made_in": "drill"
+  },
+  {
+   "id": "copper_ore",
+   "tier": "raw",
+   "icon16": "items/bw_item_copper_ore_16.png",
+   "belt8": "items/bw_item_copper_ore_8.png",
+   "atlas_cell": [
+    1,
+    0
+   ],
+   "recipe": null,
+   "made_in": "drill"
+  },
+  {
+   "id": "gold_ore",
+   "tier": "raw",
+   "icon16": "items/bw_item_gold_ore_16.png",
+   "belt8": "items/bw_item_gold_ore_8.png",
+   "atlas_cell": [
+    2,
+    0
+   ],
+   "recipe": null,
+   "made_in": "drill"
+  },
+  {
+   "id": "coal",
+   "tier": "raw",
+   "icon16": "items/bw_item_coal_16.png",
+   "belt8": "items/bw_item_coal_8.png",
+   "atlas_cell": [
+    3,
+    0
+   ],
+   "recipe": null,
+   "made_in": "drill"
+  },
+  {
+   "id": "stone",
+   "tier": "raw",
+   "icon16": "items/bw_item_stone_16.png",
+   "belt8": "items/bw_item_stone_8.png",
+   "atlas_cell": [
+    4,
+    0
+   ],
+   "recipe": null,
+   "made_in": "drill"
+  },
+  {
+   "id": "sand",
+   "tier": "raw",
+   "icon16": "items/bw_item_sand_16.png",
+   "belt8": "items/bw_item_sand_8.png",
+   "atlas_cell": [
+    5,
+    0
+   ],
+   "recipe": null,
+   "made_in": "drill"
+  },
+  {
+   "id": "log",
+   "tier": "raw",
+   "icon16": "items/bw_item_log_16.png",
+   "belt8": "items/bw_item_log_8.png",
+   "atlas_cell": [
+    6,
+    0
+   ],
+   "recipe": null,
+   "made_in": null
+  },
+  {
+   "id": "iron_ingot",
+   "tier": "refined",
+   "icon16": "items/bw_item_iron_ingot_16.png",
+   "belt8": "items/bw_item_iron_ingot_8.png",
+   "atlas_cell": [
+    0,
+    1
+   ],
+   "recipe": {
+    "iron_ore": 1
+   },
+   "made_in": "smelter"
+  },
+  {
+   "id": "copper_ingot",
+   "tier": "refined",
+   "icon16": "items/bw_item_copper_ingot_16.png",
+   "belt8": "items/bw_item_copper_ingot_8.png",
+   "atlas_cell": [
+    1,
+    1
+   ],
+   "recipe": {
+    "copper_ore": 1
+   },
+   "made_in": "smelter"
+  },
+  {
+   "id": "gold_ingot",
+   "tier": "refined",
+   "icon16": "items/bw_item_gold_ingot_16.png",
+   "belt8": "items/bw_item_gold_ingot_8.png",
+   "atlas_cell": [
+    2,
+    1
+   ],
+   "recipe": {
+    "gold_ore": 1
+   },
+   "made_in": "smelter"
+  },
+  {
+   "id": "steel_ingot",
+   "tier": "refined",
+   "icon16": "items/bw_item_steel_ingot_16.png",
+   "belt8": "items/bw_item_steel_ingot_8.png",
+   "atlas_cell": [
+    3,
+    1
+   ],
+   "recipe": {
+    "iron_ingot": 2,
+    "coal": 1
+   },
+   "made_in": "smelter"
+  },
+  {
+   "id": "glass",
+   "tier": "refined",
+   "icon16": "items/bw_item_glass_16.png",
+   "belt8": "items/bw_item_glass_8.png",
+   "atlas_cell": [
+    4,
+    1
+   ],
+   "recipe": {
+    "sand": 2
+   },
+   "made_in": "smelter"
+  },
+  {
+   "id": "plank",
+   "tier": "refined",
+   "icon16": "items/bw_item_plank_16.png",
+   "belt8": "items/bw_item_plank_8.png",
+   "atlas_cell": [
+    5,
+    1
+   ],
+   "recipe": {
+    "log": 1
+   },
+   "made_in": "sawmill"
+  },
+  {
+   "id": "iron_plate",
+   "tier": "component",
+   "icon16": "items/bw_item_iron_plate_16.png",
+   "belt8": "items/bw_item_iron_plate_8.png",
+   "atlas_cell": [
+    6,
+    1
+   ],
+   "recipe": {
+    "iron_ingot": 1
+   },
+   "made_in": "press"
+  },
+  {
+   "id": "copper_plate",
+   "tier": "component",
+   "icon16": "items/bw_item_copper_plate_16.png",
+   "belt8": "items/bw_item_copper_plate_8.png",
+   "atlas_cell": [
+    0,
+    2
+   ],
+   "recipe": {
+    "copper_ingot": 1
+   },
+   "made_in": "press"
+  },
+  {
+   "id": "gear",
+   "tier": "component",
+   "icon16": "items/bw_item_gear_16.png",
+   "belt8": "items/bw_item_gear_8.png",
+   "atlas_cell": [
+    1,
+    2
+   ],
+   "recipe": {
+    "iron_plate": 2
+   },
+   "made_in": "assembler"
+  },
+  {
+   "id": "screw",
+   "tier": "component",
+   "icon16": "items/bw_item_screw_16.png",
+   "belt8": "items/bw_item_screw_8.png",
+   "atlas_cell": [
+    2,
+    2
+   ],
+   "recipe": {
+    "steel_ingot": 1
+   },
+   "made_in": "lathe"
+  },
+  {
+   "id": "pipe",
+   "tier": "component",
+   "icon16": "items/bw_item_pipe_16.png",
+   "belt8": "items/bw_item_pipe_8.png",
+   "atlas_cell": [
+    3,
+    2
+   ],
+   "recipe": {
+    "iron_plate": 1
+   },
+   "made_in": "press"
+  },
+  {
+   "id": "copper_wire",
+   "tier": "component",
+   "icon16": "items/bw_item_copper_wire_16.png",
+   "belt8": "items/bw_item_copper_wire_8.png",
+   "atlas_cell": [
+    4,
+    2
+   ],
+   "recipe": {
+    "copper_plate": 1
+   },
+   "made_in": "assembler"
+  },
+  {
+   "id": "circuit",
+   "tier": "component",
+   "icon16": "items/bw_item_circuit_16.png",
+   "belt8": "items/bw_item_circuit_8.png",
+   "atlas_cell": [
+    5,
+    2
+   ],
+   "recipe": {
+    "copper_wire": 3,
+    "iron_plate": 1,
+    "gold_ingot": 1
+   },
+   "made_in": "assembler"
+  },
+  {
+   "id": "battery",
+   "tier": "component",
+   "icon16": "items/bw_item_battery_16.png",
+   "belt8": "items/bw_item_battery_8.png",
+   "atlas_cell": [
+    6,
+    2
+   ],
+   "recipe": {
+    "copper_plate": 1,
+    "iron_plate": 1,
+    "coal": 1
+   },
+   "made_in": "assembler"
+  }
+ ]
+}

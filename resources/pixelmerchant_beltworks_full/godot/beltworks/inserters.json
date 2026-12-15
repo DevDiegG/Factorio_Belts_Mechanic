@@ -1,0 +1,792 @@
+{
+ "frames": 8,
+ "fps_note": "swing loop; play at the tier fps. Idle = hold frame 0.",
+ "hold_frames": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "drop_frame": 4,
+ "pickup_frame": 0,
+ "directions": "n,e,s,w = drop direction (pick up from the opposite side)",
+ "kinds": {
+  "steel": {
+   "strips": {
+    "n": "sprites/inserters/bw_inserter_steel_n_16x8.png",
+    "e": "sprites/inserters/bw_inserter_steel_e_16x8.png",
+    "s": "sprites/inserters/bw_inserter_steel_s_16x8.png",
+    "w": "sprites/inserters/bw_inserter_steel_w_16x8.png"
+   },
+   "gripper_px": {
+    "n": [
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": false
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": false
+     }
+    ],
+    "e": [
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": false
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": false
+     }
+    ],
+    "s": [
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": false
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": false
+     }
+    ],
+    "w": [
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": false
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": false
+     }
+    ]
+   },
+   "size": [
+    16,
+    16
+   ],
+   "draw_offset_px": [
+    0,
+    0
+   ],
+   "reach_tiles": 1,
+   "fps": 8,
+   "atlas": "sprites/atlas/bw_inserters_atlas_16.png",
+   "atlas_rows_first": 0,
+   "arm_ramp": [
+    "gold_1",
+    "gold_2",
+    "gold_3"
+   ],
+   "note": "pixel-identical to the demo inserter"
+  },
+  "copper": {
+   "strips": {
+    "n": "sprites/inserters/bw_inserter_copper_n_16x8.png",
+    "e": "sprites/inserters/bw_inserter_copper_e_16x8.png",
+    "s": "sprites/inserters/bw_inserter_copper_s_16x8.png",
+    "w": "sprites/inserters/bw_inserter_copper_w_16x8.png"
+   },
+   "gripper_px": {
+    "n": [
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": false
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": false
+     }
+    ],
+    "e": [
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": false
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": false
+     }
+    ],
+    "s": [
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": false
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": false
+     }
+    ],
+    "w": [
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": false
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": false
+     }
+    ]
+   },
+   "size": [
+    16,
+    16
+   ],
+   "draw_offset_px": [
+    0,
+    0
+   ],
+   "reach_tiles": 1,
+   "fps": 16,
+   "atlas": "sprites/atlas/bw_inserters_atlas_16.png",
+   "atlas_rows_first": 4,
+   "arm_ramp": [
+    "wood_1",
+    "copper",
+    "wood_3"
+   ]
+  },
+  "violet": {
+   "strips": {
+    "n": "sprites/inserters/bw_inserter_violet_n_16x8.png",
+    "e": "sprites/inserters/bw_inserter_violet_e_16x8.png",
+    "s": "sprites/inserters/bw_inserter_violet_s_16x8.png",
+    "w": "sprites/inserters/bw_inserter_violet_w_16x8.png"
+   },
+   "gripper_px": {
+    "n": [
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": false
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": false
+     }
+    ],
+    "e": [
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": false
+     },
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 3.5,
+      "holding": false
+     }
+    ],
+    "s": [
+     {
+      "x": 8.0,
+      "y": 1.6,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": true
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": false
+     },
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 3.5,
+      "holding": false
+     }
+    ],
+    "w": [
+     {
+      "x": 14.4,
+      "y": 8.0,
+      "holding": true
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": true
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": true
+     },
+     {
+      "x": 1.6,
+      "y": 8.0,
+      "holding": false
+     },
+     {
+      "x": 3.5,
+      "y": 12.5,
+      "holding": false
+     },
+     {
+      "x": 8.0,
+      "y": 14.4,
+      "holding": false
+     },
+     {
+      "x": 12.5,
+      "y": 12.5,
+      "holding": false
+     }
+    ]
+   },
+   "size": [
+    16,
+    16
+   ],
+   "draw_offset_px": [
+    0,
+    0
+   ],
+   "reach_tiles": 1,
+   "fps": 24,
+   "atlas": "sprites/atlas/bw_inserters_atlas_16.png",
+   "atlas_rows_first": 8,
+   "arm_ramp": [
+    "violet_1",
+    "violet_2",
+    "violet_3"
+   ]
+  },
+  "long": {
+   "strips": {
+    "n": "sprites/inserters/bw_inserter_long_n_48x8.png",
+    "e": "sprites/inserters/bw_inserter_long_e_48x8.png",
+    "s": "sprites/inserters/bw_inserter_long_s_48x8.png",
+    "w": "sprites/inserters/bw_inserter_long_w_48x8.png"
+   },
+   "gripper_px": {
+    "n": [
+     {
+      "x": 24.0,
+      "y": 46.4,
+      "holding": true
+     },
+     {
+      "x": 13.4,
+      "y": 34.6,
+      "holding": true
+     },
+     {
+      "x": 13.6,
+      "y": 24.0,
+      "holding": true
+     },
+     {
+      "x": 13.4,
+      "y": 13.4,
+      "holding": true
+     },
+     {
+      "x": 24.0,
+      "y": 1.6,
+      "holding": false
+     },
+     {
+      "x": 13.4,
+      "y": 13.4,
+      "holding": false
+     },
+     {
+      "x": 13.6,
+      "y": 24.0,
+      "holding": false
+     },
+     {
+      "x": 13.4,
+      "y": 34.6,
+      "holding": false
+     }
+    ],
+    "e": [
+     {
+      "x": 1.6,
+      "y": 24.0,
+      "holding": true
+     },
+     {
+      "x": 13.4,
+      "y": 13.4,
+      "holding": true
+     },
+     {
+      "x": 24.0,
+      "y": 13.6,
+      "holding": true
+     },
+     {
+      "x": 34.6,
+      "y": 13.4,
+      "holding": true
+     },
+     {
+      "x": 46.4,
+      "y": 24.0,
+      "holding": false
+     },
+     {
+      "x": 34.6,
+      "y": 13.4,
+      "holding": false
+     },
+     {
+      "x": 24.0,
+      "y": 13.6,
+      "holding": false
+     },
+     {
+      "x": 13.4,
+      "y": 13.4,
+      "holding": false
+     }
+    ],
+    "s": [
+     {
+      "x": 24.0,
+      "y": 1.6,
+      "holding": true
+     },
+     {
+      "x": 34.6,
+      "y": 13.4,
+      "holding": true
+     },
+     {
+      "x": 34.4,
+      "y": 24.0,
+      "holding": true
+     },
+     {
+      "x": 34.6,
+      "y": 34.6,
+      "holding": true
+     },
+     {
+      "x": 24.0,
+      "y": 46.4,
+      "holding": false
+     },
+     {
+      "x": 34.6,
+      "y": 34.6,
+      "holding": false
+     },
+     {
+      "x": 34.4,
+      "y": 24.0,
+      "holding": false
+     },
+     {
+      "x": 34.6,
+      "y": 13.4,
+      "holding": false
+     }
+    ],
+    "w": [
+     {
+      "x": 46.4,
+      "y": 24.0,
+      "holding": true
+     },
+     {
+      "x": 34.6,
+      "y": 34.6,
+      "holding": true
+     },
+     {
+      "x": 24.0,
+      "y": 34.4,
+      "holding": true
+     },
+     {
+      "x": 13.4,
+      "y": 34.6,
+      "holding": true
+     },
+     {
+      "x": 1.6,
+      "y": 24.0,
+      "holding": false
+     },
+     {
+      "x": 13.4,
+      "y": 34.6,
+      "holding": false
+     },
+     {
+      "x": 24.0,
+      "y": 34.4,
+      "holding": false
+     },
+     {
+      "x": 34.6,
+      "y": 34.6,
+      "holding": false
+     }
+    ]
+   },
+   "size": [
+    48,
+    48
+   ],
+   "draw_offset_px": [
+    -16,
+    -16
+   ],
+   "reach_tiles": 2,
+   "fps": 8,
+   "atlas": "sprites/atlas/bw_inserters_long_atlas_48.png",
+   "atlas_rows": "n,e,s,w",
+   "note": "Telescoping. Grabs 22.4 px behind its centre (1.6 px short of the tile 2 behind, the same 1.6 px offset as the standard arm) and drops 22.4 px in front, so it reaches a belt or machine 2 tiles away over a gap tile. gripper_px are in the 48x48 sprite; subtract 16 for tile space."
+  }
+ }
+}

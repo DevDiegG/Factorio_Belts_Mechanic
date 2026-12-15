@@ -1,0 +1,594 @@
+{
+ "machine_fps": 8,
+ "frames": 4,
+ "size": [
+  32,
+  32
+ ],
+ "footprint_tiles": [
+  2,
+  2
+ ],
+ "states": [
+  "idle",
+  "working",
+  "blocked"
+ ],
+ "state_signals": {
+  "idle": "status lamp slow gold blink, mechanism at rest",
+  "working": "lamp green, mechanism animates",
+  "blocked": "lamp fast red blink, mechanism frozen, machine-specific red cue"
+ },
+ "sides_note": "inputs/outputs are compass sides of the 2x2 footprint. Sprites are drawn in world space (3/4 view) and are not rotated; if your game rotates a machine, rotate its sides in data only.",
+ "atlas_layout": "row = machine x state (order in atlas_rows), 4 frames left to right; 12 machines x 3 states = 36 rows",
+ "atlas": "sprites/atlas/bw_machines_atlas_32.png",
+ "atlas_rows": [
+  "drill_idle",
+  "drill_working",
+  "drill_blocked",
+  "smelter_idle",
+  "smelter_working",
+  "smelter_blocked",
+  "assembler_idle",
+  "assembler_working",
+  "assembler_blocked",
+  "sawmill_idle",
+  "sawmill_working",
+  "sawmill_blocked",
+  "press_idle",
+  "press_working",
+  "press_blocked",
+  "lathe_idle",
+  "lathe_working",
+  "lathe_blocked",
+  "pump_idle",
+  "pump_working",
+  "pump_blocked",
+  "furnace_t2_idle",
+  "furnace_t2_working",
+  "furnace_t2_blocked",
+  "chem_plant_idle",
+  "chem_plant_working",
+  "chem_plant_blocked",
+  "generator_idle",
+  "generator_working",
+  "generator_blocked",
+  "storage_chest_idle",
+  "storage_chest_working",
+  "storage_chest_blocked",
+  "splitter_box_idle",
+  "splitter_box_working",
+  "splitter_box_blocked"
+ ],
+ "machines": {
+  "drill": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_drill_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_drill_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_drill_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_drill_sheet_32.png",
+   "atlas_row_first": 0,
+   "status_lamp_px": null,
+   "from_demo": true,
+   "inputs": [],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [],
+   "makes": [
+    "iron_ore",
+    "copper_ore",
+    "gold_ore",
+    "coal",
+    "stone",
+    "sand"
+   ],
+   "role": "producer",
+   "note": "Place on an ore field; outputs raw items (demo machine). Output side is a suggestion; the sprite has no fixed port."
+  },
+  "smelter": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_smelter_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_smelter_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_smelter_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_smelter_sheet_32.png",
+   "atlas_row_first": 3,
+   "status_lamp_px": null,
+   "from_demo": true,
+   "inputs": [
+    "w"
+   ],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [
+    "coal",
+    "copper_ore",
+    "gold_ore",
+    "iron_ingot",
+    "iron_ore",
+    "sand"
+   ],
+   "makes": [
+    "iron_ingot",
+    "copper_ingot",
+    "gold_ingot",
+    "steel_ingot",
+    "glass"
+   ],
+   "role": "producer",
+   "note": "Demo machine. Usually fed by inserters, so any side works; w/e is a suggestion."
+  },
+  "assembler": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_assembler_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_assembler_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_assembler_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_assembler_sheet_32.png",
+   "atlas_row_first": 6,
+   "status_lamp_px": null,
+   "from_demo": true,
+   "inputs": [
+    "w"
+   ],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [
+    "coal",
+    "copper_plate",
+    "copper_wire",
+    "gold_ingot",
+    "iron_plate"
+   ],
+   "makes": [
+    "gear",
+    "copper_wire",
+    "circuit",
+    "battery"
+   ],
+   "role": "producer",
+   "note": "Demo machine. Usually fed by inserters, so any side works; w/e is a suggestion."
+  },
+  "sawmill": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_sawmill_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_sawmill_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_sawmill_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_sawmill_sheet_32.png",
+   "atlas_row_first": 9,
+   "status_lamp_px": [
+    26,
+    16
+   ],
+   "inputs": [
+    "w"
+   ],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [
+    "log"
+   ],
+   "makes": [
+    "plank"
+   ],
+   "role": "producer"
+  },
+  "press": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_press_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_press_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_press_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_press_sheet_32.png",
+   "atlas_row_first": 12,
+   "status_lamp_px": [
+    4,
+    26
+   ],
+   "inputs": [
+    "w"
+   ],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [
+    "iron_ingot",
+    "copper_ingot",
+    "iron_plate"
+   ],
+   "makes": [
+    "iron_plate",
+    "copper_plate",
+    "pipe"
+   ],
+   "role": "producer"
+  },
+  "lathe": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_lathe_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_lathe_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_lathe_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_lathe_sheet_32.png",
+   "atlas_row_first": 15,
+   "status_lamp_px": [
+    5,
+    15
+   ],
+   "inputs": [
+    "w"
+   ],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [
+    "steel_ingot"
+   ],
+   "makes": [
+    "screw"
+   ],
+   "role": "producer"
+  },
+  "pump": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_pump_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_pump_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_pump_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_pump_sheet_32.png",
+   "atlas_row_first": 18,
+   "status_lamp_px": [
+    7,
+    24
+   ],
+   "inputs": [],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [],
+   "makes": [],
+   "fluid_out": "water",
+   "role": "fluid source",
+   "note": "Outputs fluid through the pipe stub on its east side; pipes arrive in a later batch. No belt item."
+  },
+  "furnace_t2": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_furnace_t2_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_furnace_t2_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_furnace_t2_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_furnace_t2_sheet_32.png",
+   "atlas_row_first": 21,
+   "status_lamp_px": [
+    5,
+    21
+   ],
+   "inputs": [
+    "w"
+   ],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [
+    "iron_ore",
+    "copper_ore",
+    "gold_ore",
+    "iron_ingot",
+    "coal",
+    "sand"
+   ],
+   "makes": [
+    "iron_ingot",
+    "copper_ingot",
+    "gold_ingot",
+    "steel_ingot",
+    "glass"
+   ],
+   "upgrade_of": "smelter",
+   "role": "producer",
+   "note": "Tier-2 smelter: same recipes as the demo smelter (items.json made_in \"smelter\"), suggested 2x speed."
+  },
+  "chem_plant": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_chem_plant_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_chem_plant_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_chem_plant_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_chem_plant_sheet_32.png",
+   "atlas_row_first": 24,
+   "status_lamp_px": [
+    5,
+    24
+   ],
+   "inputs": [
+    "w",
+    "n"
+   ],
+   "outputs": [
+    "e"
+   ],
+   "consumes": [],
+   "makes": [],
+   "fluid_in": "water",
+   "role": "producer",
+   "note": "No item in items.json is made here yet; reserved for fluid recipes (e.g. acid, plastic) in a later item batch."
+  },
+  "generator": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_generator_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_generator_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_generator_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_generator_sheet_32.png",
+   "atlas_row_first": 27,
+   "status_lamp_px": [
+    5,
+    24
+   ],
+   "inputs": [
+    "w"
+   ],
+   "outputs": [],
+   "consumes": [
+    "coal",
+    "log",
+    "plank"
+   ],
+   "makes": [],
+   "power_out": true,
+   "role": "power",
+   "note": "Burns fuel from the west; power output connects to power poles (later batch)."
+  },
+  "storage_chest": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_storage_chest_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_storage_chest_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_storage_chest_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_storage_chest_sheet_32.png",
+   "atlas_row_first": 30,
+   "status_lamp_px": [
+    8,
+    24
+   ],
+   "inputs": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "outputs": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "consumes": [],
+   "makes": [],
+   "role": "storage",
+   "note": "working = items moving in/out; blocked = full (meter turns red)."
+  },
+  "splitter_box": {
+   "states": [
+    "idle",
+    "working",
+    "blocked"
+   ],
+   "frames": 4,
+   "fps": 8,
+   "size": [
+    32,
+    32
+   ],
+   "footprint_tiles": [
+    2,
+    2
+   ],
+   "anchor": "top-left of footprint",
+   "strips": {
+    "idle": "sprites/machines/bw_machine_splitter_box_idle_32x4.png",
+    "working": "sprites/machines/bw_machine_splitter_box_working_32x4.png",
+    "blocked": "sprites/machines/bw_machine_splitter_box_blocked_32x4.png"
+   },
+   "sheet": "sprites/machines/bw_machine_splitter_box_sheet_32.png",
+   "atlas_row_first": 33,
+   "status_lamp_px": [
+    5,
+    24
+   ],
+   "inputs": [
+    "w"
+   ],
+   "outputs": [
+    "e",
+    "s"
+   ],
+   "consumes": [],
+   "makes": [],
+   "role": "logistics",
+   "note": "Alternates items east/south; working frames 0-1 route east, 2-3 route south. blocked = both outputs backed up."
+  }
+ }
+}
