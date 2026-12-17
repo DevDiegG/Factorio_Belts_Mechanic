@@ -13,7 +13,7 @@ public:
     std::size_t tick_priority { 0 };
 
     virtual ~ITickable() = default;
-    virtual void Tick(float delta_time) = 0;
+    virtual void Tick(float delta_time, bool animation_tick) = 0;
 
 };
 

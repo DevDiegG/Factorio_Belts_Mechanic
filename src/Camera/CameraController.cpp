@@ -23,7 +23,7 @@ void CameraController::FixCameraBounds() {
 
 CameraController::~CameraController() = default;
 
-void CameraController::Tick(float delta_time) {
+void CameraController::Tick(float delta_time, bool animation_tick) {
 
     Camera2D& camera = Constants::GAME_CAMERA;
     Vector2 direction { 0, 0 };

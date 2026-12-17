@@ -31,13 +31,24 @@ add_executable(Factorio_Belts_Mechanic main.cpp
         GridClasses/GridController.h
         GridClasses/GridCell.cpp
         GridClasses/GridCell.h
-        Interfaces/IPlaceable.cpp
         Interfaces/IPlaceable.h
         Inventory/InventoryController.cpp
         Inventory/InventoryController.h
         Interfaces/ITickable.h
         Placeables/PlaceableController.cpp
         Placeables/PlaceableController.h
+        GameStructures/ConveyerBelt.cpp
+        GameStructures/ConveyerBelt.h
+        Enums.h
+        Animation/AnimComponent.cpp
+        Animation/AnimComponent.h
+        StructureView/StructureView.cpp
+        StructureView/StructureView.h
+        Art/ArtController.cpp
+        Art/ArtController.h
+        Time/Time.cpp
+        Time/Time.h
+        Interfaces/IRotatable.h
 )
 
 

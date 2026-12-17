@@ -12,7 +12,7 @@ class InventoryController : public ITickable {
 
     std::size_t selected_item { 0 };
 
-    void Tick(float delta_time) override;
+    void Tick(float delta_time, bool animation_tick) override;
 };
 
 

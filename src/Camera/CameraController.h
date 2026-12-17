@@ -13,7 +13,7 @@ class CameraController : public ITickable {
 
 public:
     ~CameraController();
-    void Tick(float delta_time) override;
+    void Tick(float delta_time, bool animation_tick) override;
 };
 
 

@@ -3,6 +3,7 @@
 //
 
 #include "GridCell.h"
+#include "../Constants.h"
 
 GridCell::~GridCell() = default;
 
@@ -10,5 +11,4 @@ GridCell::GridCell() = default;
 
 void GridCell::Draw() {
 
-    
 }

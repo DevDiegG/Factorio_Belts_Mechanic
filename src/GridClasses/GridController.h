@@ -23,8 +23,8 @@ public:
 
     GridController(std::size_t grid_width, std::size_t grid_height);
     void Draw();
-    void Tick(float delta_time) override;
-
+    void Tick(float delta_time, bool animation_tick) override;
+    void Initialize();
 
     GridCell& operator[](std::size_t index) {
         return grid->at(index);

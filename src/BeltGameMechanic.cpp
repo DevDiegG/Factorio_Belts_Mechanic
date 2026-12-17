@@ -6,11 +6,13 @@
 #include "Camera/CameraController.h"
 #include "Placeables/PlaceableController.h"
 #include "Inventory/InventoryController.h"
+#include "Art/ArtController.h"
 #include "BeltGameMechanic.h"
 #include <iostream>
 #include <ostream>
 #include "raylib.h"
 #include "Utils.h"
+#include "Time/Time.h"
 
 
 void BeltGameMechanic::Initialize() {
@@ -28,8 +30,12 @@ void BeltGameMechanic::Initialize() {
     placeable_controller = std::make_unique<PlaceableController>();
     grid_system = std::make_unique<GridController>(Constants::WORLD_SIZE, Constants::WORLD_SIZE);
     inventory_controller = std::make_unique<InventoryController>();
+    art_controller = std::make_unique<ArtController>();
 
-    placeable_controller->Construct(inventory_controller.get() , grid_system.get());
+    art_controller->Initialize();
+    placeable_controller->Construct(inventory_controller.get() , grid_system.get(), art_controller.get());
+    grid_system->Initialize();
+    placeable_controller->Initialize();
 
     game_ticks.push_back(inventory_controller.get());
     game_ticks.push_back(placeable_controller.get());
@@ -43,31 +49,43 @@ void BeltGameMechanic::Initialize() {
     camera.rotation = 0.0f;
     camera.zoom = 1.0f;
 
+    animation_time = GameTime::ANIMATION_FRAME_TIME;
+
 }
 
 void BeltGameMechanic::Tick() {
 
     BeginDrawing();
     ClearBackground(RAYWHITE);
+    DrawFPS(0,0);
     BeginMode2D(Constants::GAME_CAMERA);
 
-    for (const auto& game_tick : game_ticks) {
-        game_tick->Tick(GetFrameTime());
+    const float frame_time { GetFrameTime() };
+
+    animation_time -= frame_time;
+    bool update_animations { false };
+
+    if (animation_time <= 0) {
+
+        animation_time = GameTime::ANIMATION_FRAME_TIME;
+        update_animations = true;
     }
 
-    Vector2 pos = Utils::GetGridWorldPoint(GetScreenToWorld2D(GetMousePosition(), Constants::GAME_CAMERA), Constants::CELL_SIZE);
+    for (const auto& game_tick : game_ticks) {
+        game_tick->Tick(frame_time, update_animations);
+    }
 
-    DrawRectangle(pos.x, pos.y, Constants::CELL_SIZE, Constants::CELL_SIZE, RED);
-
-    DrawLine(0 , 0 , Constants::WORLD_SIZE, 0, BLACK);
-    DrawLine(0 , Constants::WORLD_SIZE , Constants::WORLD_SIZE, Constants::WORLD_SIZE, BLACK);
-    DrawLine(0 , 0 , 0, Constants::WORLD_SIZE, BLACK);
-    DrawLine(Constants::WORLD_SIZE , 0 , Constants::WORLD_SIZE, Constants::WORLD_SIZE, BLACK);
+    // DrawLine(0 , 0 , Constants::WORLD_SIZE, 0, BLACK);
+    // DrawLine(0 , Constants::WORLD_SIZE , Constants::WORLD_SIZE, Constants::WORLD_SIZE, BLACK);
+    // DrawLine(0 , 0 , 0, Constants::WORLD_SIZE, BLACK);
+    // DrawLine(Constants::WORLD_SIZE , 0 , Constants::WORLD_SIZE, Constants::WORLD_SIZE, BLACK);
 
 
     EndMode2D();
     EndDrawing();
 }
+
+
 
 bool BeltGameMechanic::ShouldClose() {
 

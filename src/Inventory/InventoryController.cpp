@@ -4,7 +4,7 @@
 
 #include "InventoryController.h"
 
-void InventoryController::Tick(float delta_time) {
+void InventoryController::Tick(float delta_time, bool animation_tick) {
 
 
 }
