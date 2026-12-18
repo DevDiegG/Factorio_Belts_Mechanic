@@ -34,12 +34,13 @@ void BeltGameMechanic::Initialize() {
     art_controller = std::make_unique<ArtController>();
     structures_factory = std::make_unique<StructuresFactory>();
 
+    art_controller->Initialize();
+    inventory_controller->Initialize();
 
     structures_factory->Construct(this);
     structures_factory->Initialize();
 
-    art_controller->Initialize();
-    placeable_controller->Construct(inventory_controller.get() , grid_system.get(), art_controller.get());
+    placeable_controller->Construct(inventory_controller.get() , grid_system.get(), art_controller.get(), structures_factory.get());
     placeable_controller->Initialize();
 
     grid_system->Initialize();

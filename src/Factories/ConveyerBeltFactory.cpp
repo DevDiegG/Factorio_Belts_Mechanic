@@ -15,7 +15,7 @@ void ConveyerBeltFactory::Construct(ArtController *art_controller) {
 
 }
 
-std::unique_ptr<IPlaceable> ConveyerBeltFactory::Create() {
+std::unique_ptr<IPlaceable> ConveyerBeltFactory::Create(const StructureInitData& init_data) {
 
     return std::make_unique<Structures::ConveyerBelt>(&art_controller->belts_tile_set.at(0));
 }

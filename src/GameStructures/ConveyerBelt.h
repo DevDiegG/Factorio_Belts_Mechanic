@@ -15,7 +15,7 @@ namespace Structures {
 
     class ConveyerBelt : public IPlaceable , public IRotatable {
 
-        Enums::Orientation orientation;
+        Enums::Orientation orientation { };
 
         StructureView* structure_view { nullptr };
 

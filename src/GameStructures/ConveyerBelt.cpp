@@ -24,7 +24,7 @@ namespace Structures {
     }
 
     void ConveyerBelt::Hover(Vector2 position) {
-
+        world_position = position;
     }
 
     void ConveyerBelt::UnPlace() {

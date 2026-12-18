@@ -60,6 +60,8 @@ add_executable(Factorio_Belts_Mechanic main.cpp
         Factories/StructuresFactory.h
         Factories/ConveyerBeltFactory.cpp
         Factories/ConveyerBeltFactory.h
+        Factories/StructureInitData.cpp
+        Factories/StructureInitData.h
 )
 
 

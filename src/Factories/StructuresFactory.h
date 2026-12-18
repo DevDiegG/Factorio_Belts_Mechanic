@@ -9,6 +9,7 @@
 #include "../Enums.h"
 #include "../Interfaces/IFactory.h"
 
+struct StructureInitData;
 class BeltGameMechanic;
 class IPlaceable;
 
@@ -16,10 +17,11 @@ class StructuresFactory {
 
     BeltGameMechanic* belt_mechanic { nullptr };
 
-    std::unordered_map<Enums::GameStructures,  std::unique_ptr<IFactory<IPlaceable>>> structures_factory { };
+    std::unordered_map<Enums::GameStructures,  std::unique_ptr<IFactory<IPlaceable, StructureInitData>>> structures_factory { };
 
 public:
 
+    std::unique_ptr<IPlaceable> Create(const StructureInitData& init_data);
     void Construct(BeltGameMechanic* belt_mechanic);
     void Initialize();
 };

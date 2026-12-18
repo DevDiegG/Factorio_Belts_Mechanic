@@ -8,10 +8,13 @@
 #include <ostream>
 #include "raylib.h"
 #include "../Art/ArtController.h"
+#include "../Factories/StructuresFactory.h"
+#include "../Factories/StructureInitData.h"
 #include "../GameStructures/ConveyerBelt.h"
 #include "../GridClasses/GridCell.h"
 #include "../GridClasses/GridController.h"
 #include "../Interfaces/IRotatable.h"
+#include "../Inventory/InventoryController.h"
 
 void PlaceableController::PlaceObject() {
 
@@ -29,7 +32,10 @@ void PlaceableController::PlaceObject() {
 
     selected_cell.grid_placeable = std::move(hovered_placeable);
 
-    hovered_placeable = std::make_unique<Structures::ConveyerBelt>(&art_controller->belts_tile_set.at(0), last_orientation);
+    StructureInitData init_data { inventory_controller->GetSelectedGameStructures(), last_orientation, pos};
+    hovered_placeable = structures_factory->Create(init_data);
+
+    //hovered_placeable = std::make_unique<Structures::ConveyerBelt>(&art_controller->belts_tile_set.at(0), last_orientation);
 
     // selected_cell.grid_placeable = std::make_unique<Structures::ConveyerBelt>(
     //     false, Enums::Orientation::Right, 0, pos, &art_controller->belts_tile_set.at(0));
@@ -88,13 +94,15 @@ void PlaceableController::DrawHoveredItem() {
 
     Vector2 pos = Utils::GetGridWorldPoint(GetScreenToWorld2D(GetMousePosition(), Constants::GAME_CAMERA), Constants::CELL_SIZE);
 
-    hovered_placeable->Place(pos);
+    hovered_placeable->Hover(pos);
     hovered_placeable->Tick(0.f, false);
 }
 
 void PlaceableController::Initialize() {
 
     last_orientation = Enums::Orientation::Right;
-    hovered_placeable = std::make_unique<Structures::ConveyerBelt>(&art_controller->belts_tile_set.at(0), last_orientation);
+
+    StructureInitData init_data { inventory_controller->GetSelectedGameStructures(), last_orientation, { 0, 0}};
+    hovered_placeable = structures_factory->Create(init_data);
 
 }

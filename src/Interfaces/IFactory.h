@@ -7,11 +7,11 @@
 
 #pragma once
 
-template <typename T>
+template <typename T, typename Args>
 class IFactory {
 
     public:
-    virtual std::unique_ptr<T> Create() = 0;
+    virtual std::unique_ptr<T> Create(const Args& args) = 0;
     virtual ~IFactory() = default;
 };
 
