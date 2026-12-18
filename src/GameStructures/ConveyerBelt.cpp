@@ -23,6 +23,10 @@ namespace Structures {
         world_position = position;
     }
 
+    void ConveyerBelt::Hover(Vector2 position) {
+
+    }
+
     void ConveyerBelt::UnPlace() {
 
     }
@@ -37,6 +41,11 @@ namespace Structures {
         orientation = static_cast<Enums::Orientation>(Utils::Next(next, (int)(orientation), 3));
     }
 
+    void ConveyerBelt::UpdateCurrentFrame(std::size_t new_current_frame) {
+
+        anim_component.current_frame = new_current_frame;
+    }
+
     ConveyerBelt::ConveyerBelt(bool is_fixed, Enums::Orientation orientation, std::size_t current_frame,Vector2 world_position, StructureView* structure_view)  :
     is_fixed(is_fixed), orientation(orientation), world_position(world_position) , structure_view(structure_view) {
 
@@ -44,6 +53,10 @@ namespace Structures {
     }
 
     ConveyerBelt::ConveyerBelt(StructureView *structure_view,  Enums::Orientation orientation) : structure_view(structure_view) , orientation(orientation) {
+
+    }
+
+    ConveyerBelt::ConveyerBelt(StructureView *structure_view) : structure_view(structure_view) {
 
     }
 } // Structures

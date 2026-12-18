@@ -4,9 +4,7 @@
 
 #ifndef FACTORIO_BELTS_MECHANIC_ENUMS_H
 #define FACTORIO_BELTS_MECHANIC_ENUMS_H
-
-#endif //FACTORIO_BELTS_MECHANIC_ENUMS_H
-
+#pragma once
 
 namespace Enums {
 
@@ -28,4 +26,12 @@ namespace Enums {
         Straight,
         Corner
     };
+
+    enum class GameStructures {
+
+        ConveyerBelt = 0,
+    };
 }
+
+
+#endif //FACTORIO_BELTS_MECHANIC_ENUMS_H

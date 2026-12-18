@@ -49,6 +49,17 @@ add_executable(Factorio_Belts_Mechanic main.cpp
         Time/Time.cpp
         Time/Time.h
         Interfaces/IRotatable.h
+        GameStructures/BeltSegment.cpp
+        GameStructures/BeltSegment.h
+        Items/Item.cpp
+        Items/Item.h
+        GameStructures/BeltsController.cpp
+        GameStructures/BeltsController.h
+        Interfaces/IFactory.h
+        Factories/StructuresFactory.cpp
+        Factories/StructuresFactory.h
+        Factories/ConveyerBeltFactory.cpp
+        Factories/ConveyerBeltFactory.h
 )
 
 

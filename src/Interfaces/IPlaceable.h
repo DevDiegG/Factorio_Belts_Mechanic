@@ -15,6 +15,7 @@ public:
     virtual ~IPlaceable() = default;
 
     virtual void Place(Vector2 position) = 0;
+    virtual void Hover(Vector2 position) = 0;
     virtual void UnPlace() = 0;
 
 };

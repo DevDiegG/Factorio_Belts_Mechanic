@@ -6,10 +6,11 @@
 #include "Camera/CameraController.h"
 #include "Placeables/PlaceableController.h"
 #include "Inventory/InventoryController.h"
+#include "GameStructures/BeltsController.h"
 #include "Art/ArtController.h"
+#include "Factories/StructuresFactory.h"
 #include "BeltGameMechanic.h"
 #include <iostream>
-#include <ostream>
 #include "raylib.h"
 #include "Utils.h"
 #include "Time/Time.h"
@@ -31,11 +32,17 @@ void BeltGameMechanic::Initialize() {
     grid_system = std::make_unique<GridController>(Constants::WORLD_SIZE, Constants::WORLD_SIZE);
     inventory_controller = std::make_unique<InventoryController>();
     art_controller = std::make_unique<ArtController>();
+    structures_factory = std::make_unique<StructuresFactory>();
+
+
+    structures_factory->Construct(this);
+    structures_factory->Initialize();
 
     art_controller->Initialize();
     placeable_controller->Construct(inventory_controller.get() , grid_system.get(), art_controller.get());
-    grid_system->Initialize();
     placeable_controller->Initialize();
+
+    grid_system->Initialize();
 
     game_ticks.push_back(inventory_controller.get());
     game_ticks.push_back(placeable_controller.get());

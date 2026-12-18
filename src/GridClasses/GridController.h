@@ -8,7 +8,6 @@
 #include <array>
 #include <cstddef>
 #include "../Constants.h"
-#include <memory>
 #include "GridCell.h"
 
 

@@ -8,7 +8,7 @@
 #include <unordered_map>
 #include "raylib.h"
 #include "array"
-#endif //FACTORIO_BELTS_MECHANIC_CONSTANTS_H
+#pragma once
 
 namespace Enums {
     enum class Orientation;
@@ -41,10 +41,13 @@ namespace Constants {
     inline constexpr std::string_view CONVEYER_BELT_TILE_PATH = "resources/belts/belts_tile_set.png";
     inline constexpr std::size_t CONVEYER_BELT_TILE_SIZE = 16;
     inline constexpr std::size_t CONVEYER_BELT_TILE_QUANTITY = 176;
-
+    inline constexpr std::size_t CONVEYER_BELT_SEGMENT_SIZE = 10;
     inline constexpr std::array<std::size_t, 10> TILES_ORIENTATIONS { 0 , 1, 3, 4 };
+
 
 
     //inline const std:.
 
 }
+
+#endif //FACTORIO_BELTS_MECHANIC_CONSTANTS_H
