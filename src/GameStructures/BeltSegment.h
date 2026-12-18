@@ -11,19 +11,19 @@
 class Item;
 
 namespace Structures {
-    class ConveyerBelt;
+    class BasicConveyerBelt;
 }
 
 class BeltSegment {
 
 
-    Structures::ConveyerBelt* tip { nullptr };
-    Structures::ConveyerBelt* end { nullptr };
+    Structures::BasicConveyerBelt* tip { nullptr };
+    Structures::BasicConveyerBelt* end { nullptr };
 
-    std::array<Structures::ConveyerBelt*, Constants::CONVEYER_BELT_SEGMENT_SIZE> segments { };
+    std::array<Structures::BasicConveyerBelt*, Constants::CONVEYER_BELT_SEGMENT_SIZE> segments { };
     std::vector<std::size_t> items { };
 
-    void IntroduceTile(Structures::ConveyerBelt* belt);
+    void IntroduceTile(Structures::BasicConveyerBelt* belt);
     void Tick();
 };
 

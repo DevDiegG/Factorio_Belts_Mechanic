@@ -9,16 +9,18 @@
 #include "../Interfaces/IPlaceable.h"
 
 
+class BeltsController;
 struct StructureInitData;
 class ArtController;
 
 class ConveyerBeltFactory : public IFactory<IPlaceable, StructureInitData> {
 
     ArtController* art_controller { nullptr };
+    BeltsController* belts_controller { nullptr };
 
 public:
 
-    void Construct(ArtController* art_controller);
+    void Construct(ArtController* art_controller, BeltsController* belts_controller);
     std::unique_ptr<IPlaceable> Create(const StructureInitData& init_data) override;
 
     ConveyerBeltFactory();

@@ -6,7 +6,7 @@
 #include "ConveyerBeltFactory.h"
 #include "StructureInitData.h"
 #include "../BeltGameMechanic.h"
-#include "../GameStructures/ConveyerBelt.h"
+#include "../GameStructures/BasicConveyerBelt.h"
 
 std::unique_ptr<IPlaceable> StructuresFactory::Create(const StructureInitData& init_data) {
 
@@ -22,9 +22,8 @@ void StructuresFactory::Initialize() {
 
     std::unique_ptr<ConveyerBeltFactory> conveyer_belt_factory = std::make_unique<ConveyerBeltFactory>();
 
-    conveyer_belt_factory->Construct(belt_mechanic->art_controller.get());
+    conveyer_belt_factory->Construct(belt_mechanic->art_controller.get(), belt_mechanic->belts_controller.get());
 
-    structures_factory[Enums::GameStructures::ConveyerBelt] = std::move(conveyer_belt_factory);
-
+    structures_factory[Enums::GameStructures::BasicConveyerBelt] = std::move(conveyer_belt_factory);
 
 }

@@ -10,7 +10,7 @@
 #include "../Art/ArtController.h"
 #include "../Factories/StructuresFactory.h"
 #include "../Factories/StructureInitData.h"
-#include "../GameStructures/ConveyerBelt.h"
+#include "../GameStructures/BasicConveyerBelt.h"
 #include "../GridClasses/GridCell.h"
 #include "../GridClasses/GridController.h"
 #include "../Interfaces/IRotatable.h"
@@ -22,24 +22,19 @@ void PlaceableController::PlaceObject() {
 
     std::size_t cell_index = Utils::WorldPositionToIndex(pos, Constants::CELL_SIZE, Constants::WORLD_CELL_WIDTH);
 
-    std::cout << cell_index << std::endl;
-
     GridCell& selected_cell = (*grid_controller)[cell_index];
 
     if (selected_cell.grid_placeable) return;
 
-    hovered_placeable->Place(pos);
+    hovered_placeable.reset();
 
-    selected_cell.grid_placeable = std::move(hovered_placeable);
+    Vector2 grid_position = Utils::GetGridPosition(cell_index, Constants::WORLD_CELL_WIDTH);
 
-    StructureInitData init_data { inventory_controller->GetSelectedGameStructures(), last_orientation, pos};
-    hovered_placeable = structures_factory->Create(init_data);
+    StructureInitData init_data { inventory_controller->GetSelectedGameStructures(), last_orientation, pos, cell_index, grid_position};
+    selected_cell.grid_placeable = std::move(structures_factory->Create(init_data));
+    selected_cell.grid_placeable->Place(pos);
 
-    //hovered_placeable = std::make_unique<Structures::ConveyerBelt>(&art_controller->belts_tile_set.at(0), last_orientation);
-
-    // selected_cell.grid_placeable = std::make_unique<Structures::ConveyerBelt>(
-    //     false, Enums::Orientation::Right, 0, pos, &art_controller->belts_tile_set.at(0));
-
+    hovered_placeable = std::move(structures_factory->Create(init_data));
 }
 
 void PlaceableController::RemoveObject() {
@@ -48,13 +43,11 @@ void PlaceableController::RemoveObject() {
 
     std::size_t cell_index = Utils::WorldPositionToIndex(pos, Constants::CELL_SIZE, Constants::WORLD_CELL_WIDTH);
 
-    std::cout << cell_index << std::endl;
-
     GridCell& selected_cell = (*grid_controller)[cell_index];
 
     if (!selected_cell.grid_placeable) return;
 
-    selected_cell.grid_placeable.release();
+    selected_cell.grid_placeable.reset();
 }
 
 void PlaceableController::Tick(float delta_time, bool animation_tick) {
@@ -102,7 +95,7 @@ void PlaceableController::Initialize() {
 
     last_orientation = Enums::Orientation::Right;
 
-    StructureInitData init_data { inventory_controller->GetSelectedGameStructures(), last_orientation, { 0, 0}};
+    StructureInitData init_data { inventory_controller->GetSelectedGameStructures(), last_orientation, { 0, 0}, 0, { 0 , 0}};
     hovered_placeable = structures_factory->Create(init_data);
 
 }

@@ -37,8 +37,8 @@ add_executable(Factorio_Belts_Mechanic main.cpp
         Interfaces/ITickable.h
         Placeables/PlaceableController.cpp
         Placeables/PlaceableController.h
-        GameStructures/ConveyerBelt.cpp
-        GameStructures/ConveyerBelt.h
+        GameStructures/BasicConveyerBelt.cpp
+        GameStructures/BasicConveyerBelt.h
         Enums.h
         Animation/AnimComponent.cpp
         Animation/AnimComponent.h

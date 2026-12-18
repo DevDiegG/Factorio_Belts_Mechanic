@@ -26,12 +26,13 @@ class BeltGameMechanic {
     std::unique_ptr<CameraController> camera_controller { nullptr };
     std::unique_ptr<PlaceableController> placeable_controller { nullptr };
     std::unique_ptr<InventoryController> inventory_controller { nullptr };
-    std::unique_ptr<BeltsController> belts_controller { nullptr };
     std::unique_ptr<StructuresFactory> structures_factory { nullptr };
 
 public:
 
+    std::unique_ptr<BeltsController> belts_controller { nullptr };
     std::unique_ptr<ArtController> art_controller { nullptr };
+
     void Initialize();
     void Tick();
     bool ShouldClose();

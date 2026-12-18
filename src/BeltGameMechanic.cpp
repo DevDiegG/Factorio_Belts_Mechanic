@@ -33,6 +33,10 @@ void BeltGameMechanic::Initialize() {
     inventory_controller = std::make_unique<InventoryController>();
     art_controller = std::make_unique<ArtController>();
     structures_factory = std::make_unique<StructuresFactory>();
+    belts_controller = std::make_unique<BeltsController>();
+
+    belts_controller->Construct(grid_system.get());
+    belts_controller->Initialize();
 
     art_controller->Initialize();
     inventory_controller->Initialize();
@@ -45,10 +49,12 @@ void BeltGameMechanic::Initialize() {
 
     grid_system->Initialize();
 
+
     game_ticks.push_back(inventory_controller.get());
     game_ticks.push_back(placeable_controller.get());
     game_ticks.push_back(grid_system.get());
     game_ticks.push_back(camera_controller.get());
+    game_ticks.push_back(belts_controller.get());
 
     Camera2D& camera = Constants::GAME_CAMERA;
 

@@ -62,8 +62,7 @@ void ArtController::Initialize() {
             Texture2D texture = LoadTextureFromImage(tileImage);
 
             Enums::Orientation orientation = static_cast<Enums::Orientation>(tileY);
-            std::cout << tileY << std::endl;
-            std::cout << Enums::to_string(orientation) << std::endl;
+
 
             belts_tile_set[0].structures_tile_set[orientation].push_back(texture);
 
@@ -83,6 +82,5 @@ void ArtController::Initialize() {
         }
     }
 
-    std::cout << "Done" << std::endl;
 
 }

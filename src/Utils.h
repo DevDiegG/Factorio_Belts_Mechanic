@@ -5,12 +5,21 @@
 #ifndef FACTORIO_BELTS_MECHANIC_UTILS_H
 #define FACTORIO_BELTS_MECHANIC_UTILS_H
 #include <cmath>
+#include <vector>
+#include "Constants.h"
+#include "Enums.h"
 #include "raylib.h"
+#include "raymath.h"
 #include "iostream"
 
-#endif //FACTORIO_BELTS_MECHANIC_UTILS_H
+#pragma once
 
  namespace Utils {
+
+     inline Vector2 GetOrientationNextPosition(Enums::Orientation orientation, const Vector2 from) {
+
+         return Constants::ORIENTATION_DIRECTIONS.at(orientation) + from;
+     }
 
      inline bool IsMouseInBounds(const int world_size, const Camera2D& camera) {
 
@@ -46,12 +55,47 @@
          return Vector2(column * cell_size, row * cell_size);
      }
 
+     inline std::vector<int> GetDiamondNeighborsIndex(int index, int  rows, int  cols, int  radius) {
+
+         int r0 = index / cols;
+         int c0 = index % cols;
+
+         std::vector<int> neighbors { };
+
+         for (int dr = -radius; dr <= radius; ++dr) {
+             int max_dc = radius - std::abs(dr);
+             for (int dc = -max_dc; dc <= max_dc; ++dc) {
+
+                 if (dr == 0 && dc == 0) continue;
+
+                 int r = r0 + dr;
+                 int c = c0 + dc;
+
+                 if (r >= 0 && r < rows && c >= 0 && c < cols) {
+
+                     neighbors.push_back(r * cols + c);
+                 }else
+                 {
+
+                     neighbors.push_back(Constants::NULL_INDEX);
+                 }
+             }
+         }
+
+         return neighbors;
+     }
+
      inline Vector2 GetGridWorldPoint(Vector2 position, const int cell_size) {
 
          return {
              std::floor(position.x / cell_size) * cell_size,
              std::floor(position.y / cell_size) * cell_size
          };
+     }
+
+     inline Vector2 GetGridPosition(std::size_t index, const int world_size) {
+
+         return Vector2( index % world_size, index / world_size );
      }
 
      inline std::size_t WorldPositionToIndex(Vector2 position, const int cell_size, const int grid_width) {
@@ -62,3 +106,5 @@
          return y * grid_width + x;
      }
  }
+
+#endif //FACTORIO_BELTS_MECHANIC_UTILS_H

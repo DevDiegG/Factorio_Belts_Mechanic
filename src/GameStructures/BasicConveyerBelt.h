@@ -10,19 +10,27 @@
 #include "../StructureView/StructureView.h"
 #include "../Enums.h"
 
+class BeltsController;
+struct StructureInitData;
+
 namespace Structures {
 
 
-    class ConveyerBelt : public IPlaceable , public IRotatable {
-
-        Enums::Orientation orientation { };
+    class BasicConveyerBelt : public IPlaceable , public IRotatable {
 
         StructureView* structure_view { nullptr };
+        BeltsController* belts_controller { nullptr };
 
     public:
 
+        BasicConveyerBelt* belt_tip { nullptr };
+        BasicConveyerBelt* belt_tail { nullptr };
+        Enums::Orientation orientation { };
         bool is_fixed { false };
         Vector2 world_position { };
+        Vector2 grid_position { };
+        std::size_t grid_index { };
+
         Animation::AnimComponent anim_component { 0, 3};
 
         void Tick(float delta_time, bool animation_tick) override;
@@ -33,12 +41,13 @@ namespace Structures {
         void Rotate(bool next) override;
         void UpdateCurrentFrame(std::size_t new_current_frame);
 
-        ~ConveyerBelt() override = default;
+        ~BasicConveyerBelt() override;
+        BasicConveyerBelt();
 
-        ConveyerBelt(bool is_fixed, Enums::Orientation orientation, std::size_t current_frame, Vector2 world_position, StructureView* structure_view);
+        BasicConveyerBelt(bool is_fixed, Enums::Orientation orientation, std::size_t current_frame, Vector2 world_position, StructureView* structure_view);
 
-        ConveyerBelt(StructureView* structure_view, Enums::Orientation orientation);
-        ConveyerBelt(StructureView* structure_view);
+        void Construct(const StructureInitData& init_data, BeltsController* belts_controller, StructureView* structure_view);
+
     };
 
 

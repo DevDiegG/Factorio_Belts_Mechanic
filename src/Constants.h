@@ -8,6 +8,7 @@
 #include <unordered_map>
 #include "raylib.h"
 #include "array"
+#include "Enums.h"
 #pragma once
 
 namespace Enums {
@@ -34,6 +35,17 @@ namespace Constants {
         {KEY_D, {-1, 0}},
         {KEY_W, {0, 1}},
         {KEY_S, {0, -1}},
+
+    };
+
+    inline constexpr int NULL_INDEX { -1 };
+
+    inline const std::unordered_map<Enums::Orientation, Vector2> ORIENTATION_DIRECTIONS
+    {
+        {Enums::Orientation::Up, { 0, -1}},
+        {Enums::Orientation::Right, { 1, 0}},
+        {Enums::Orientation::Down, { 0, 1}},
+        {Enums::Orientation::Left, { -1, 0}},
 
     };
 

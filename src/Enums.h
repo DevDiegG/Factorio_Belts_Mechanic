@@ -29,7 +29,7 @@ namespace Enums {
 
     enum class GameStructures {
 
-        ConveyerBelt = 0,
+        BasicConveyerBelt = 0,
     };
 }
 

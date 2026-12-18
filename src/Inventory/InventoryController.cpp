@@ -21,7 +21,7 @@ void InventoryController::Tick(float delta_time, bool animation_tick) {
 
 void InventoryController::Initialize() {
 
-    game_structures.push_back(Enums::GameStructures::ConveyerBelt);
+    game_structures.push_back(Enums::GameStructures::BasicConveyerBelt);
 }
 
 Enums::GameStructures InventoryController::GetSelectedGameStructures() {

@@ -5,10 +5,10 @@
 #include "BeltSegment.h"
 #include <cassert>
 
-#include "ConveyerBelt.h"
+#include "BasicConveyerBelt.h"
 #include "../Utils.h"
 
-void BeltSegment::IntroduceTile(Structures::ConveyerBelt *belt) {
+void BeltSegment::IntroduceTile(Structures::BasicConveyerBelt *belt) {
 
     bool found = false;
 
